@@ -1,4 +1,5 @@
-## WOENSDAG 22 maart 🦋
+# Bouwen🦋
+## WOENSDAG 22 maart 
 
 Vandaag ben ik begonnen met coderen. Voordat ik kon beginnen moest ik in de terminal werken om enkele bestanden te kunnen toevoegen. Het gaat hier om de bestanden
 * package.json
