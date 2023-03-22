@@ -1,0 +1,16 @@
+## WOENSDAG 22 maart 🦋
+
+Vandaag ben ik begonnen met coderen. Voordat ik kon beginnen moest ik in de terminal werken om enkele bestanden te kunnen toevoegen. Het gaat hier om de bestanden
+* package.json
+* package-lock.json
+* De node bestanden
+
+### Proces
+Dit doe ik aan de hand van npm init. Vervolgens voer ik alle gegevens in en voer ik een npm install express ejs. Toen heb ik een index.js aangemaakt met wat code. Hierin staat bijvoorbeeld mijn API link. 
+
+`const url = 'https://api.buurtcampus-oost.fdnd.nl/api/v1/stekjes?first=1000'
+const data = await fetch(url).then((response) => response.json())`
+
+Als dit allemaal is gebeurd dan voer ik een npm start uit en kreeg ik een localhost link voor mijn website. 
+
+Wel moest ik nog alle andere mapjes met code en foto's kopieren en plakken voor een werkende website. 
