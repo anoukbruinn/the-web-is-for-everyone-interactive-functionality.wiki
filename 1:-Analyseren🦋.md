@@ -9,4 +9,16 @@ Voor deze sprint ga ik de DLC 3 keer doornemen:
 * Presentation layer, toevoegen van CSS voor de huisstijl.
 * Client-side scripting, toevoegen van Javascript om user experience te verbeteren. 
 
-  
+### Technieken
+
+Voor het bouwen van de site zal ik de volgende technieken gebruiken:
+
+* Node
+* Ejs
+* Express
+* API
+* CSS
+* HTML
+* Javascript
+* API van de opdrachtgever
+* Lighthouse
