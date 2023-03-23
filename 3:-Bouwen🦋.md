@@ -15,3 +15,18 @@ const data = await fetch(url).then((response) => response.json())`
 Als dit allemaal is gebeurd dan voer ik een npm start uit en kreeg ik een localhost link voor mijn website. 
 
 Wel moest ik nog alle andere mapjes met code en foto's kopieren en plakken voor een werkende website. 
+
+## donderdag 23 maart
+
+Ik ben vandaag verder gegaan met coderen. Ik heb een deel van het inlogformulier gemaakt, dit is namelijk de eerste stap die je moet uitvoeren om een stekje te reserveren. 
+
+### CSS
+Dit is een stukje van de css hiervan: 
+ 
+`.signup_link {
+    margin-top: 10px;
+    margin-left: 5px;
+    margin-bottom: 10px;
+    text-align: center;
+    font-size: 16px;
+    color: #ffffff ;`
