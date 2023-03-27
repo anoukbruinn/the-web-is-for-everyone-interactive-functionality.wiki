@@ -22,3 +22,5 @@ Voor het bouwen van de site zal ik de volgende technieken gebruiken:
 * Javascript
 * API van de opdrachtgever
 * Lighthouse
+
+## Progressive enhancement 
