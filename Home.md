@@ -3,3 +3,6 @@
 [Ontwerpen🦋](https://github.com/anoukbruinn/the-web-is-for-everyone-interactive-functionality/wiki/2:-Ontwerpen%F0%9F%A6%8B)
 
 [Bouwen🦋](https://github.com/anoukbruinn/the-web-is-for-everyone-interactive-functionality/wiki/3:-Bouwen%F0%9F%A6%8B)
+
+[Integreren🦋](https://github.com/anoukbruinn/the-web-is-for-everyone-interactive-functionality/wiki/4:-Integreren%F0%9F%A6%8B)
+
