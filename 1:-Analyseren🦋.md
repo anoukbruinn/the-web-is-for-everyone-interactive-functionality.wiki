@@ -1,4 +1,10 @@
 # Analyseren 🦋
+
+## Doel van de opdracht 
+"Het doel van deze opdracht is te leren hoe je een interactieve functionaliteit kan ontwerpen en maken met behulp van Progressive Enhancement zodat het voor iedereen toegankelijk is."
+
+***
+
 ## MAANDAG 20 maart 
 
 Vandaag heb ik de INSTRUCTION.md gelezen voor deze opdracht. Aan de hand van het lezen van deze instructies heb ik een userstory uitgekozen.
