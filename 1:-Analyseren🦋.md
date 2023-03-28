@@ -36,3 +36,6 @@ Voor het bouwen van de site zal ik de volgende technieken gebruiken:
 * Lighthouse
 
 ## Progressive enhancement 
+
+Het woord progressive in progressive enhancement betekent het creëren van een ontwerp dat een eenvoudigere maar nog steeds bruikbare ervaring biedt voor gebruikers van oudere browsers en apparaten met beperkte mogelijkheden.
+
