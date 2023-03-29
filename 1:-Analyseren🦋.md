@@ -39,3 +39,11 @@ Voor het bouwen van de site zal ik de volgende technieken gebruiken:
 
 Het woord progressive in progressive enhancement betekent het creëren van een ontwerp dat een eenvoudigere maar nog steeds bruikbare ervaring biedt voor gebruikers van oudere browsers en apparaten met beperkte mogelijkheden.
 
+## WOENSDAG 29 maart 
+
+Ik ben vandaag aan de slag gegaan met het maken van een pop up formulier. Ik heb hier eerst onderzoek naar gedaan over hoe ik dit kon doen. Ik heb op youtube gekeken naar video's.
+
+Dit is een van de video's daarvan:
+
+
+<img width="900" alt="Scherm­afbeelding 2023-03-29 om 11 06 56" src="https://user-images.githubusercontent.com/112856687/228489660-fbb0d611-4a8d-4503-b50f-aef91ada9d8e.png">
