@@ -30,3 +30,7 @@ Dit is een stukje van de css hiervan:
     text-align: center;
     font-size: 16px;
     color: #ffffff ;`
+
+## WOENSDAG 29 maart 
+
+Vandaag heb ik gewerkt aan het maken van een popup aanmeld formulier. 
