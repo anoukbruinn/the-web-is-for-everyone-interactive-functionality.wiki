@@ -7,3 +7,5 @@ Ik heb dit opgelost met deze code.
 
 
 Daarna hebben we met zijn 6en nog gezeten om te kijken naar mijn ontwerp.  
+
+![6533E3D5-FCC7-4315-B1F9-D91FEFDD409A_1_105_c](https://user-images.githubusercontent.com/112856687/228815476-c73d40fc-c4fd-4a8a-9936-14d598d1aa0c.jpeg)
