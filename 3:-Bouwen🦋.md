@@ -33,4 +33,7 @@ Dit is een stukje van de css hiervan:
 
 ## WOENSDAG 29 maart 
 
-Vandaag heb ik gewerkt aan het maken van een popup aanmeld formulier. 
+Vandaag heb ik gewerkt aan het maken van een popup aanmeld formulier. Dit is mij gelukt. Het resultaat is hieronder te zien.
+<img width="900" alt="Scherm­afbeelding 2023-03-30 om 13 01 27" src="https://user-images.githubusercontent.com/112856687/228816318-492af402-ce6a-476e-901d-395d501df47b.png">
+
+
