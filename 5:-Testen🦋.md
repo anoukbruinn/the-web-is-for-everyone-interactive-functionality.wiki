@@ -13,4 +13,5 @@ Daarna hebben we met zijn 6en nog gezeten om te kijken naar mijn ontwerp.
 ## VRIJDAG 31 maart
 
 Vandaag hebben we in kleine groepjes onze websites getest op verschillende devices van nu en van vroeger. Dit deden in groepjes met mensen die een website maken voor dezelfde opdrachtgever. 
+![IMG_9108](https://user-images.githubusercontent.com/112856687/229749083-61086495-2f4c-4394-91bc-7f2e63b55f40.jpeg)
 
