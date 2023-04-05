@@ -9,8 +9,10 @@ Vandaag ben ik begonnen met coderen. Voordat ik kon beginnen moest ik in de term
 ### Proces
 Dit doe ik aan de hand van npm init. Vervolgens voer ik alle gegevens in en voer ik een npm install express ejs. Toen heb ik een index.js aangemaakt met wat code. Hierin staat bijvoorbeeld mijn API link. 
 
-`const url = 'https://api.buurtcampus-oost.fdnd.nl/api/v1/stekjes?first=1000'
-const data = await fetch(url).then((response) => response.json())`
+```js
+const url = 'https://api.buurtcampus-oost.fdnd.nl/api/v1/stekjes?first=1000'
+const data = await fetch(url).then((response) => response.json())
+```
 
 Als dit allemaal is gebeurd dan voer ik een npm start uit en kreeg ik een localhost link voor mijn website. 
 
@@ -23,13 +25,15 @@ Ik ben vandaag verder gegaan met coderen. Ik heb een deel van het inlogformulier
 ### CSS
 Dit is een stukje van de css hiervan: 
  
-`.signup_link {
+```css
+.signup_link {
     margin-top: 10px;
     margin-left: 5px;
     margin-bottom: 10px;
     text-align: center;
     font-size: 16px;
-    color: #ffffff ;`
+    color: #ffffff ;
+```
 
 ## WOENSDAG 29 maart 
 
