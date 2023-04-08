@@ -7,5 +7,5 @@ Hierin liet ze allemaal gave dingen zien over wat ze nu heeft voor portfolio. Oo
 
 Ze had een aantal voorbeelden laten zien.
 
-[Atria](https://atria.non-linear.studio/)
-[Halo media](https://halomedia.com/)
+* [Atria](https://atria.non-linear.studio/)
+* [Halo media](https://halomedia.com/)
